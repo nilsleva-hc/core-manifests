@@ -1,0 +1,11 @@
+{
+  "name": "manifest-dev-server",
+  "private": true,
+  "scripts": {
+    "dev": "serve public -l 4000 --cors"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
+

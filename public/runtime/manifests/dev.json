@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2025-11-19T12:00:00Z",
+  "modules": [
+    {
+      "id": "chat",
+      "title": "Chat",
+      "description": "Real-time messaging and collaboration.",
+      "icon": "💬",
+      "enabled": true,
+      "activeVersion": "1.0.0",
+      "fallbackVersion": "1.0.0",
+      "bundleUrl": "http://localhost:4000/modules/chat/1.0.0-dev/chat-1.0.0.jsbundle",
+      "fallbackBundleUrl": "http://localhost:4000/modules/chat/1.0.0-dev/chat-1.0.0.jsbundle",
+      "sha256": "1f67959d02c1b2253f80118e69c97b9be1ac318f1d1a832c4b2e590d3d5ba09c",
+      "webBundleUrl": "http://localhost:4000/modules/chat/1.0.0-dev/chat-1.0.0.web.js",
+      "webSha256": "e4939229c7a8b3a7bf372d8de570f5fd1d474b261097293934430ee15b79bf87"
+    }
+  ]
+}
+
